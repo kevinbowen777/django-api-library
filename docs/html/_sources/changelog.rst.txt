@@ -27,6 +27,28 @@ with advance notice in the **Deprecations** section of releases.
 
 .. towncrier release notes start
 
+django-api-library 0.3.10 (2026-12-15)
+======================================
+
+New features
+------------
+
+-  (`#647 <https://github.com/kevinbowen777/django-api-library/issues/647>`_): Upgrade Django to 6.1.4
+
+-  (`#647 <https://github.com/kevinbowen777/django-api-library/issues/647>`_): Add support for Python 3.15
+
+
+Security updated
+----------------
+
+-  (`#645 <https://github.com/kevinbowen777/django-api-library/issues/645>`_): Rewrite GitHub actions with zizmor remediation
+
+
+Contributor-facing changes
+--------------------------
+
+-  (`#644 <https://github.com/kevinbowen777/django-api-library/issues/644>`_): Upgrade BitBucket remote repo URL
+
 django-api-library 0.3.9 (2026-11-03)
 =====================================
 
